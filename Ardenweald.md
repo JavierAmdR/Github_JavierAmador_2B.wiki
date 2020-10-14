@@ -5,4 +5,7 @@ Los etéreos y umbríos bosques de Ardenweald son el lugar al que regresan los e
 
 Lo primero que debéis hacer es buscar a la Reina del Invierno, señora de Ardenweald y de la curia de las sílfides nocturnas, para transmitirle unas noticias urgentes.
 > En las profundidades de Ardenweald se restauran las semillas silvestres que nutren a los espíritus durmientes de la naturaleza hasta que están listos para despertar.
-
+### Habitantes
+* Hadas
+* Vorkai
+* Sylvar
