@@ -17,3 +17,7 @@ Los primeros pasos de los campeones de Azeroth en Revendreth son en el Distrito 
 ## Castillo Nathria
 
 Sobre todas estas tierras se cierne imponente el Castillo Nathria, la fortaleza de sire Denatrius. Este antiguo baluarte es la sede del Maestro, de sus partidarios y —si hemos de dar crédito a los rebeldes traidores— de algo siniestro que podría hacer trizas las sociedades de todas las Tierras Sombrías...
+### Habitantes
+* Venthyr
+* La Legión Pétrea
+* Dragadores
