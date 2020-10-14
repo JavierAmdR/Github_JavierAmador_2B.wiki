@@ -8,13 +8,13 @@ En esta [Wiki](https://github.com/JavierAmdR/Github_JavierAmador_2B/wiki) hablar
 
 | Ardenweald     | Sílfides Nocturnas |
 | ----------- | ----------- |
-| [![Ardenweald](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Ardenweald.jpg)](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Ardenweald.jpg)     | ![Sílfides](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Fae_Sigil.png)    |
+| [![Ardenweald](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Ardenweald.jpg)](Ardenweald)     | ![Sílfides](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Fae_Sigil.png)    |
 
 | Bastion     | Kyrian |
 | ----------- | ----------- |
-| [![Bastion](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Bastion.jpg)](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Bastion.jpg)     | ![Kyrian](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Kyrian_Sigil.png)    |
+| [![Bastion](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Bastion.jpg)](Bastion)     | ![Kyrian](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Kyrian_Sigil.png)    |
 
 | Maldraxxus     | Necroseñores |
 | ----------- | ----------- |
-| [![Maldraxxus](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Maldraxxus.jpg)](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Maldraxxus.jpg)     | ![Necroseñores](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Death_Lords_Sigil.png)    |
+| [![Maldraxxus](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Maldraxxus.jpg)](Maldraxxus)     | ![Necroseñores](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Death_Lords_Sigil.png)    |
 
