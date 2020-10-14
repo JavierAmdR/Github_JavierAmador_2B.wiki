@@ -4,7 +4,7 @@ En esta [Wiki](https://github.com/JavierAmdR/Github_JavierAmador_2B/wiki) hablar
 
 | Revendreth     | Venthyr |
 | ----------- | ----------- |
-| [![Revendreth](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Revendreth_Postcard.jpg)](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Revendreth_Postcard.jpg)     | ![Venthyr](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Venthyr_Sigil.png)    |
+| [![Revendreth](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Revendreth_Postcard.jpg)](Revendreth)     | ![Venthyr](https://github.com/JavierAmdR/Github_JavierAmador_2B/blob/master/Wikisource/Imagenes/Venthyr_Sigil.png)    |
 
 | Ardenweald     | Sílfides Nocturnas |
 | ----------- | ----------- |
