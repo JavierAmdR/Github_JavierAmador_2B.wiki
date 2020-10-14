@@ -5,4 +5,8 @@ Ha estallado el caos en las Tierras Sombrías. Durante su lucha contra los Abjur
 
 Pronto se pone de manifiesto que los necroseñores tienen serios problemas. Dos de las cinco casas gobernantes yacen en ruinas y su líder colectivo, el Prelado, está en paradero desconocido. En el caos resultante, las tres casas que quedan luchan sin piedad y con toda clase de sabotajes con el fin de reclamar el Trono del Prelado, pues quien tenga en su poder esta antigua fortaleza comandará los ejércitos de las Tierras Sombrías.
 > El Prelado fue un gran estratega prácticamente imbatible en el campo de batalla. Ausente durante largo tiempo de su impenetrable sagrario, dejó tras de sí mensajes crípticos y profecías que apuntaban a la llegada de alguien que podría encarnar el poder de Maldraxxus y salvar el reino de sí mismo.
+### Habitantes
+* Abominaciones
+* Gladiadores
+* Exánimes
 
